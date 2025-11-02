@@ -1,0 +1,8 @@
+ALGORITHM NOTE
+VAR
+Note: INTEGER;
+BEGIN
+IF note>=50 THEN
+write ("najeh")
+ELSE write ("sa9et")
+END
